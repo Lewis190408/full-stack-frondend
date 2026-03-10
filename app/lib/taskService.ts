@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:4000/task';
+const API_URL = 'https://full-stack-backend-livid.vercel.app';
 
 export const fetchTasks = async () => {
     try{
